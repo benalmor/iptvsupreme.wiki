@@ -1,4 +1,4 @@
-Welcome to the IPTVSupreme.com wiki!
+Welcome to the https://iptvsupreme.com wiki!
 
 An open-source project designed to minimize buffering issues in streaming, online gaming, and real-time communication. By combining intelligent caching, adaptive streaming, and network optimization, it ensures smoother playback and a better user experience across devices and platforms.
 
